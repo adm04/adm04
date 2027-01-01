@@ -1,6 +1,6 @@
 <!-- ADM-OS // SYSTEM HEADER BANNER -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-banner.svg?v=5" width="100%" alt="Arkadeb Mondal - Header Banner"/>
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-banner.svg?v=6" width="100%" alt="Arkadeb Mondal - Header Banner"/>
 </p>
 
 <!-- INSTRUMENT BADGES ROW -->
@@ -22,7 +22,7 @@
 <!-- ANIMATED TERMINAL TYPEWRITER -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=750&height=40&lines=%5B%2B%5D+AI+PRODUCT+DESIGNER;%5B%2B%5D+CRAFTING+MONOCHROMATIC+HIGH-PERFORMANCE+WEB+SYSTEMS;%5B%2B%5D+WELCOME+TO+ADM04+CONSOLE" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=750&height=40&lines=%5B%2B%5D+AI+PRODUCT+DESIGNER;%5B%2B%5D+CRAFTING+MONOCHROMATIC+HIGH-PERFORMANCE+WEB+SYSTEMS;%5B%2B%5D+WELCOME+TO+ADM04+CONSOLE" alt="Typing SVG" />
   </a>
 </div>
 
@@ -62,10 +62,10 @@
   <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/hero-bio.gif?v=1" width="100%" alt="Hero Bio Animation" />
   <br/><br/>
   <!-- Profile Details Card -->
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-profile-details.svg?v=2" width="100%" alt="Profile Summary" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-profile-details.svg?v=3" width="100%" alt="Profile Summary" />
   <br/><br/>
   <!-- Animated GitHub Streak Card -->
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-streak.svg?v=2" width="100%" alt="Animated GitHub Streak Widget" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-streak.svg?v=3" width="100%" alt="Animated GitHub Streak Widget" />
 </div>
 
 </td>
@@ -80,31 +80,31 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://the-inner-citadel.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-inner-citadel.svg?v=1" width="100%" alt="The Inner Citadel: One Stoic quote or story for every day of the year, told by a marble emperor who crumbles as you scroll." /></a>
+      <a href="https://the-inner-citadel.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-inner-citadel.svg?v=2" width="100%" alt="The Inner Citadel: One Stoic quote or story for every day of the year, told by a marble emperor who crumbles as you scroll." /></a>
       <br/><a href="https://the-inner-citadel.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/The-Inner-citadel">Source code</a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://skill-tree-pink.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-skill-tree.svg?v=1" width="100%" alt="Skill Tree: An interactive 3D tree that maps 49,968 free learning resources across 76 AI skills." /></a>
+      <a href="https://skill-tree-pink.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-skill-tree.svg?v=2" width="100%" alt="Skill Tree: An interactive 3D tree that maps 49,968 free learning resources across 76 AI skills." /></a>
       <br/><a href="https://skill-tree-pink.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/Skill-tree">Source code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/adm04/go-viral"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-go-viral.svg?v=1" width="100%" alt="Go Viral: A bot that finds breakout Instagram reels, explains why they worked and sends you a daily brief." /></a>
+      <a href="https://github.com/adm04/go-viral"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-go-viral.svg?v=2" width="100%" alt="Go Viral: A bot that finds breakout Instagram reels, explains why they worked and sends you a daily brief." /></a>
       <br/><a href="https://github.com/adm04/go-viral">Source code</a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://stone-paper-scissors-adm.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-stone-paper-scissors.svg?v=1" width="100%" alt="Stone Paper Scissors: A 3D multiplayer game for 2 to 10 friends. Share one link and throw hands. No sign-up." /></a>
+      <a href="https://stone-paper-scissors-adm.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-stone-paper-scissors.svg?v=2" width="100%" alt="Stone Paper Scissors: A 3D multiplayer game for 2 to 10 friends. Share one link and throw hands. No sign-up." /></a>
       <br/><a href="https://stone-paper-scissors-adm.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/stone-paper-scissors">Source code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://vortexkit.arkadeb03.workers.dev"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-vortexkit.svg?v=1" width="100%" alt="VortexKit: 50 free tools for images, PDFs, data and audio that run privately in your browser." /></a>
+      <a href="https://vortexkit.arkadeb03.workers.dev"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-vortexkit.svg?v=2" width="100%" alt="VortexKit: 50 free tools for images, PDFs, data and audio that run privately in your browser." /></a>
       <br/><a href="https://vortexkit.arkadeb03.workers.dev"><b>Live site</b></a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://cosmic-kundali-app.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-cosmic-kundali.svg?v=1" width="100%" alt="Cosmic Kundali: A Vedic birth chart generator with precise planetary positions, in several languages." /></a>
+      <a href="https://cosmic-kundali-app.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-cosmic-kundali.svg?v=2" width="100%" alt="Cosmic Kundali: A Vedic birth chart generator with precise planetary positions, in several languages." /></a>
       <br/><a href="https://cosmic-kundali-app.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/cosmic-kundali-app">Source code</a>
     </td>
   </tr>
@@ -116,7 +116,7 @@
 <h3 align="left">[03 // GLOBAL MATRIX &amp; PRESENCE]</h3>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/globe.webp?v=1" width="100%" alt="Rotating 3D globe with arcs leaving Kolkata, India" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/globe.webp?v=2" width="100%" alt="Rotating 3D globe with arcs leaving Kolkata, India" />
 </div>
 
 <hr opacity="0.2"/>
@@ -163,7 +163,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/tech-icons.svg?v=1" width="100%" alt="Tools: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, Figma, Python, PostgreSQL, Docker, Git, GitHub, VS Code, Tailwind, Postman" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/tech-icons.svg?v=2" width="100%" alt="Tools: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, Figma, Python, PostgreSQL, Docker, Git, GitHub, VS Code, Tailwind, Postman" />
 </p>
 
 <hr opacity="0.2"/>
@@ -172,15 +172,15 @@
 <h3 align="left">[05 // ACTIVITY &amp; REPOSITORY METRICS]</h3>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-activity-overview.svg?v=2" width="100%" alt="Activity Overview Radar Chart" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-activity-overview.svg?v=3" width="100%" alt="Activity Overview Radar Chart" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-languages.svg?v=2" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-languages.svg?v=3" width="48%" alt="Top Languages" />
   &nbsp;
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-productive-time.svg?v=2" width="48%" alt="Productive Hours" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-productive-time.svg?v=3" width="48%" alt="Productive Hours" />
 </div>
 
 <br/>
@@ -205,7 +205,7 @@
 
 <div align="center">
   <a href="https://htmlpreview.github.io/?https://github.com/adm04/adm04/blob/main/arka-player-interactive.html" target="_blank" title="Click to open The Batman (2022) 29-Track Score Player">
-    <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-player.svg?v=4" width="340" alt="Animated Music Player Widget" />
+    <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-player.svg?v=5" width="340" alt="Animated Music Player Widget" />
   </a>
   <br/><br/>
   <a href="https://htmlpreview.github.io/?https://github.com/adm04/adm04/blob/main/arka-player-interactive.html" target="_blank">
