@@ -1,4 +1,4 @@
-name: Update contribution matrix
+name: Update profile stats
 
 on:
   schedule:
@@ -16,16 +16,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Draw the contribution matrix
-        run: python3 scripts/contribution_matrix.py
+      - name: Draw the contribution matrix and overview cards
+        run: python3 scripts/contribution_matrix.py && python3 scripts/overview_cards.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if it changed
         run: |
-          git add assets/contribution-matrix.svg
+          git add assets/contribution-matrix.svg assets/arka-streak.svg assets/arka-profile-details.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update contribution matrix"
+          git commit -m "Update profile stats"
           git pull --rebase
           git push

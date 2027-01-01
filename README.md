@@ -62,10 +62,10 @@
   <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/hero-bio.gif?v=1" width="100%" alt="Hero Bio Animation" />
   <br/><br/>
   <!-- Profile Details Card -->
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-profile-details.svg?v=3" width="100%" alt="Profile Summary" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-profile-details.svg?v=4" width="100%" alt="Profile Summary" />
   <br/><br/>
   <!-- Animated GitHub Streak Card -->
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-streak.svg?v=3" width="100%" alt="Animated GitHub Streak Widget" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-streak.svg?v=4" width="100%" alt="Animated GitHub Streak Widget" />
 </div>
 
 </td>
