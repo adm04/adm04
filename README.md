@@ -74,8 +74,17 @@
 
 <hr opacity="0.2"/>
 
-<!-- 02 // CASE FILES (PROJECTS) -->
-<h3 align="left">[02 // CASE FILES: SELECTED PROJECTS]</h3>
+<!-- 02 // CONTRIBUTION MATRIX -->
+<h3 align="left">[02 // CONTRIBUTION MATRIX]</h3>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/contribution-matrix.svg?v=1" width="100%" alt="Contributions in the last year, refreshed daily" />
+</div>
+
+<hr opacity="0.2"/>
+
+<!-- 03 // CASE FILES (PROJECTS) -->
+<h3 align="left">[03 // CASE FILES: SELECTED PROJECTS]</h3>
 
 <table>
   <tr>
@@ -113,7 +122,7 @@
 <hr opacity="0.2"/>
 
 <!-- GLOBAL PRESENCE MATRIX -->
-<h3 align="left">[03 // GLOBAL MATRIX &amp; PRESENCE]</h3>
+<h3 align="left">[04 // GLOBAL MATRIX &amp; PRESENCE]</h3>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/globe.webp?v=2" width="100%" alt="Rotating 3D globe with arcs leaving Kolkata, India" />
@@ -121,8 +130,8 @@
 
 <hr opacity="0.2"/>
 
-<!-- 04 // STACKS -->
-<h3 align="left">[04 // DESIGN STACK &amp; TECHNICAL STACK]</h3>
+<!-- 05 // STACKS -->
+<h3 align="left">[05 // DESIGN STACK &amp; TECHNICAL STACK]</h3>
 
 > #### [A] DESIGN STACK
 <p align="left">
@@ -168,8 +177,8 @@
 
 <hr opacity="0.2"/>
 
-<!-- 05 // METRICS & ACTIVITY GRAPH -->
-<h3 align="left">[05 // ACTIVITY &amp; REPOSITORY METRICS]</h3>
+<!-- 06 // METRICS & ACTIVITY GRAPH -->
+<h3 align="left">[06 // ACTIVITY &amp; REPOSITORY METRICS]</h3>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-activity-overview.svg?v=3" width="100%" alt="Activity Overview Radar Chart" />
@@ -187,15 +196,6 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=adm04&theme=react-dark&bg_color=0a0a0a&color=d71921&line=d71921&point=ffffff&area=true&title_color=ffffff&text_color=999999" width="100%" alt="Activity Graph" />
-</div>
-
-<hr opacity="0.2"/>
-
-<!-- CONTRIBUTIONS & SPACE SHOOTER -->
-<h3 align="left">[06 // CONTRIBUTION MATRIX]</h3>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/game.gif" alt="Space Shooter Contribution Graph" width="100%" />
 </div>
 
 <hr opacity="0.2"/>
