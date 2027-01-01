@@ -41,20 +41,18 @@
   [ROLE] <b>AI Product Designer</b><br/>
   [LOC] <b>Kolkata, India (IST / UTC +5:30)</b><br/>
   [SYS] <b>Open to work — actively looking for UX/UI roles, remote-first.</b><br/>
-  [CLASSIFIED] <b>Secretly Batman. 🦇</b>
+  [CLASSIFIED] <b>Secretly Batman.</b> <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/icon-bat.svg?v=1" width="44" height="44" align="middle" alt="" />
 </p>
 
 <p><b>[CAPABILITIES]</b></p>
-<ul>
-  <li>🎨 <b>UI/UX Design:</b> Research to high-fidelity prototypes, Figma &amp; Adobe XD.</li>
-  <li>📊 <b>Data-Driven Design:</b> MS Clarity heatmaps informing layout &amp; conversion decisions.</li>
-  <li>🧩 <b>Design Systems:</b> Scalable components, dev-ready handoff via Figma Dev Mode.</li>
-  <li>🏦 <b>Domain Depth:</b> 3+ years across fintech, edtech &amp; e-commerce platforms.</li>
-  <li>⚡ <b>Vibe Coder:</b> AI-assisted builds (Claude, Antigravity) for prototypes &amp; personal projects.</li>
-</ul>
+  <p><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/icon-pencil.svg?v=1" width="44" height="44" align="middle" alt="" />&nbsp; <b>UI/UX Design</b><br/>Research to high-fidelity prototypes, Figma &amp; Adobe XD.</p>
+  <p><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/icon-chart.svg?v=1" width="44" height="44" align="middle" alt="" />&nbsp; <b>Data-Driven Design</b><br/>MS Clarity heatmaps informing layout &amp; conversion decisions.</p>
+  <p><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/icon-components.svg?v=1" width="44" height="44" align="middle" alt="" />&nbsp; <b>Design Systems</b><br/>Scalable components, dev-ready handoff via Figma Dev Mode.</p>
+  <p><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/icon-bank.svg?v=1" width="44" height="44" align="middle" alt="" />&nbsp; <b>Domain Depth</b><br/>3+ years across fintech, edtech &amp; e-commerce platforms.</p>
+  <p><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/icon-bolt.svg?v=1" width="44" height="44" align="middle" alt="" />&nbsp; <b>Vibe Coder</b><br/>AI-assisted builds (Claude, Antigravity) for prototypes &amp; personal projects.</p>
 
 <p><b>[CURRENT STATUS]</b></p>
-<p>🟢 <b>Immediately available, open to remote &amp; Kolkata-based roles.</b></p>
+<p><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/icon-available.svg?v=1" width="44" height="44" align="middle" alt="" />&nbsp; <b>Immediately available</b><br/>Open to remote &amp; Kolkata-based roles.</p>
 
 </td>
 <td valign="top" width="45%">
@@ -165,7 +163,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,figma,py,postgres,docker,git,github,vscode,tailwind,postman&theme=dark&perline=9" alt="Skills Icons" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/tech-icons.svg?v=1" width="100%" alt="Tools: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, Figma, Python, PostgreSQL, Docker, Git, GitHub, VS Code, Tailwind, Postman" />
 </p>
 
 <hr opacity="0.2"/>
