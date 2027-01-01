@@ -181,15 +181,15 @@
 <h3 align="left">[06 // ACTIVITY &amp; REPOSITORY METRICS]</h3>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-activity-overview.svg?v=4" width="100%" alt="Activity overview: private work, commits, new repos and pull requests" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/activity-overview.svg?v=1" width="100%" alt="Activity overview: private work, commits, new repos and pull requests" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-languages.svg?v=4" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/activity-languages.svg?v=1" width="48%" alt="Top Languages" />
   &nbsp;
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-productive-time.svg?v=4" width="48%" alt="Productive Hours" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/activity-hours.svg?v=1" width="48%" alt="Productive Hours" />
 </div>
 
 <br/>

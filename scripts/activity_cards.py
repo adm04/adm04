@@ -78,7 +78,7 @@ def overview(c):
         out += (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#1c1c1c" stroke-width="12"/>'
                 f'<circle class="a" style="--p:{max(1.2, n / total * 100):.1f};animation-delay:{i * 0.18:.2f}s" pathLength="100" cx="{cx}" cy="{cy}" r="{r}" fill="none" '
                 f'stroke="{color}" stroke-width="12" stroke-linecap="round" stroke-dasharray="{max(1.2, n / total * 100):.1f} 100" transform="rotate(-90 {cx} {cy})"/>')
-    card("arka-activity-overview", 800, 260, out)
+    card("activity-overview", 800, 260, out)
 
 
 def languages(repos):
@@ -103,7 +103,7 @@ def languages(repos):
     out += (f'<g transform="translate(286 130)"><circle r="52" fill="none" stroke="#1c1c1c" stroke-width="20"/><g>{ring}'
             f'<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></g>'
             f'{dot(len(sizes), 0, 10, 30, WHITE, "middle")}</g>')
-    card("arka-languages", 380, 220, out)
+    card("activity-languages", 380, 220, out)
 
 
 def hours(stamps):
@@ -121,7 +121,7 @@ def hours(stamps):
         out += dot(f"{h:02d}", round(26 + h * 14.2, 1), 183, 12, "#a5a5a5", "middle")
     out += (f'<g class="m"><rect x="-46" y="66" width="46" height="100" fill="url(#scan)"><animate attributeName="x" values="-46;380" dur="4s" repeatCount="indefinite"/></rect></g>'
             + word("Busiest hour", 20, 207, 12, "#b5b5b5") + dot(f"{best:02d}:00 - {(best + 1) % 24:02d}:00", 102, 208, 16, RED))
-    card("arka-productive-time", 380, 220, out)
+    card("activity-hours", 380, 220, out)
 
 
 def graph(days):

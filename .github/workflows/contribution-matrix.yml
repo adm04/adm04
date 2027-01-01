@@ -22,7 +22,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if it changed
         run: |
-          git add assets/contribution-matrix.svg assets/arka-streak.svg assets/arka-profile-details.svg assets/arka-activity-overview.svg assets/arka-languages.svg assets/arka-productive-time.svg assets/activity-graph.svg
+          git add assets/contribution-matrix.svg assets/arka-streak.svg assets/arka-profile-details.svg assets/activity-overview.svg assets/activity-languages.svg assets/activity-hours.svg assets/activity-graph.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
