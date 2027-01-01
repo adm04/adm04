@@ -20,7 +20,7 @@
       0%, 100% { opacity: 0.8; }
       50% { opacity: 1; fill: #FF3B44; }
     }
-    .mono { font-family: 'Space Mono', 'Courier New', monospace; }
+    .mono { font-family: -apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
     .peak-anim { animation: peakBarPulse 2.5s ease-in-out infinite; }
   </style>
 

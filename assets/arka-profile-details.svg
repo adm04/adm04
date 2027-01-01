@@ -30,7 +30,7 @@
       0%, 100% { opacity: 0.5; }
       50% { opacity: 1; }
     }
-    .mono { font-family: 'Space Mono', 'Courier New', monospace; }
+    .mono { font-family: -apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
     .curve-anim { animation: curvePulse 3s ease-in-out infinite; }
     .node-anim { animation: nodeBlink 2s ease-in-out infinite; }
   </style>

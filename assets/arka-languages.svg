@@ -20,7 +20,7 @@
       0%, 100% { opacity: 0.85; }
       50% { opacity: 1; }
     }
-    .mono { font-family: 'Space Mono', 'Courier New', monospace; }
+    .mono { font-family: -apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
     .ring-anim { animation: ringPulse 3s ease-in-out infinite; }
   </style>
 

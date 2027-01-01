@@ -37,7 +37,7 @@
       85% { opacity: 0.8; }
       100% { transform: translateX(475px); opacity: 0; }
     }
-    .mono { font-family: 'Space Mono', 'Courier New', monospace; }
+    .mono { font-family: -apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
     .ring-rotate { transform-origin: 247.5px 72px; animation: ringRotate 12s linear infinite; }
     .flame-anim { transform-origin: 247.5px 44px; animation: flamePulse 2s ease-in-out infinite; }
     .radar-bar { animation: streakRadar 5s ease-in-out infinite; }

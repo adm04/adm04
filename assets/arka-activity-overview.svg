@@ -37,7 +37,7 @@
     .radar-node {
       animation: nodeBlink 2s ease-in-out infinite;
     }
-    .mono { font-family: 'Space Mono', 'Courier New', monospace; }
+    .mono { font-family: -apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
   </style>
 
   <!-- OLED Dark Background -->

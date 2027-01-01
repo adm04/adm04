@@ -1,6 +1,6 @@
 <!-- ADM-OS // SYSTEM HEADER BANNER -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-banner.svg?v=3" width="100%" alt="Arkadeb Mondal - Header Banner"/>
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-banner.svg?v=5" width="100%" alt="Arkadeb Mondal - Header Banner"/>
 </p>
 
 <!-- INSTRUMENT BADGES ROW -->
@@ -22,29 +22,29 @@
 <!-- ANIMATED TERMINAL TYPEWRITER -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=750&height=40&lines=%5B%2B%5D+FULL-STACK+ARCHITECT+%26+UI%2FUX+DESIGNER;%5B%2B%5D+CRAFTING+MONOCHROMATIC+HIGH-PERFORMANCE+WEB+SYSTEMS;%5B%2B%5D+WELCOME+TO+ADM04+CONSOLE" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=750&height=40&lines=%5B%2B%5D+AI+PRODUCT+DESIGNER;%5B%2B%5D+CRAFTING+MONOCHROMATIC+HIGH-PERFORMANCE+WEB+SYSTEMS;%5B%2B%5D+WELCOME+TO+ADM04+CONSOLE" alt="Typing SVG" />
   </a>
 </div>
 
 <hr opacity="0.2"/>
 
 <!-- 01 // OVERVIEW & METRICS MATRIX -->
-<h3 align="left"><code>[01 // OVERVIEW &amp; SYSTEM METRICS]</code></h3>
+<h3 align="left">[01 // OVERVIEW &amp; SYSTEM METRICS]</h3>
 
 <table>
   <tr>
     <td valign="top" width="55%">
 
-# <code>ARKADEB MONDAL</code>
+# ARKADEB MONDAL
 
 <p>
-  <code>[ROLE]</code> <b>UX/UI Designer</b><br/>
-  <code>[LOC]</code> <b>Kolkata, India (IST / UTC +5:30)</b><br/>
-  <code>[SYS]</code> <b>Open to work — actively looking for UX/UI roles, remote-first.</b><br/>
-  <code>[CLASSIFIED]</code> <b>Secretly Batman. 🦇</b>
+  [ROLE] <b>AI Product Designer</b><br/>
+  [LOC] <b>Kolkata, India (IST / UTC +5:30)</b><br/>
+  [SYS] <b>Open to work — actively looking for UX/UI roles, remote-first.</b><br/>
+  [CLASSIFIED] <b>Secretly Batman. 🦇</b>
 </p>
 
-<p><b><code>[CAPABILITIES]</code></b></p>
+<p><b>[CAPABILITIES]</b></p>
 <ul>
   <li>🎨 <b>UI/UX Design:</b> Research to high-fidelity prototypes, Figma &amp; Adobe XD.</li>
   <li>📊 <b>Data-Driven Design:</b> MS Clarity heatmaps informing layout &amp; conversion decisions.</li>
@@ -53,7 +53,7 @@
   <li>⚡ <b>Vibe Coder:</b> AI-assisted builds (Claude, Antigravity) for prototypes &amp; personal projects.</li>
 </ul>
 
-<p><b><code>[CURRENT STATUS]</code></b></p>
+<p><b>[CURRENT STATUS]</b></p>
 <p>🟢 <b>Immediately available, open to remote &amp; Kolkata-based roles.</b></p>
 
 </td>
@@ -64,10 +64,10 @@
   <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/hero-bio.gif?v=1" width="100%" alt="Hero Bio Animation" />
   <br/><br/>
   <!-- Profile Details Card -->
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-profile-details.svg?v=1" width="100%" alt="Profile Summary" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-profile-details.svg?v=2" width="100%" alt="Profile Summary" />
   <br/><br/>
   <!-- Animated GitHub Streak Card -->
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-streak.svg?v=1" width="100%" alt="Animated GitHub Streak Widget" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-streak.svg?v=2" width="100%" alt="Animated GitHub Streak Widget" />
 </div>
 
 </td>
@@ -76,19 +76,66 @@
 
 <hr opacity="0.2"/>
 
+<!-- 02 // CASE FILES (PROJECTS) -->
+<h3 align="left">[02 // CASE FILES: SELECTED PROJECTS]</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://the-inner-citadel.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-inner-citadel.svg?v=1" width="100%" alt="The Inner Citadel: One Stoic quote or story for every day of the year, told by a marble emperor who crumbles as you scroll." /></a>
+      <br/><a href="https://the-inner-citadel.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/The-Inner-citadel">Source code</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://skill-tree-pink.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-skill-tree.svg?v=1" width="100%" alt="Skill Tree: An interactive 3D tree that maps 49,968 free learning resources across 76 AI skills." /></a>
+      <br/><a href="https://skill-tree-pink.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/Skill-tree">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/adm04/go-viral"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-go-viral.svg?v=1" width="100%" alt="Go Viral: A bot that finds breakout Instagram reels, explains why they worked and sends you a daily brief." /></a>
+      <br/><a href="https://github.com/adm04/go-viral">Source code</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://stone-paper-scissors-adm.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-stone-paper-scissors.svg?v=1" width="100%" alt="Stone Paper Scissors: A 3D multiplayer game for 2 to 10 friends. Share one link and throw hands. No sign-up." /></a>
+      <br/><a href="https://stone-paper-scissors-adm.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/stone-paper-scissors">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://vortexkit.arkadeb03.workers.dev"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-vortexkit.svg?v=1" width="100%" alt="VortexKit: 50 free tools for images, PDFs, data and audio that run privately in your browser." /></a>
+      <br/><a href="https://vortexkit.arkadeb03.workers.dev"><b>Live site</b></a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://cosmic-kundali-app.vercel.app"><img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/project-cosmic-kundali.svg?v=1" width="100%" alt="Cosmic Kundali: A Vedic birth chart generator with precise planetary positions, in several languages." /></a>
+      <br/><a href="https://cosmic-kundali-app.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/adm04/cosmic-kundali-app">Source code</a>
+    </td>
+  </tr>
+</table>
+
+<hr opacity="0.2"/>
+
 <!-- GLOBAL PRESENCE MATRIX -->
-<h3 align="left"><code>[02 // GLOBAL MATRIX &amp; PRESENCE]</code></h3>
+<h3 align="left">[03 // GLOBAL MATRIX &amp; PRESENCE]</h3>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/3d-globe.svg?v=3" width="100%" alt="3D Global Matrix" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/globe.webp?v=1" width="100%" alt="Rotating 3D globe with arcs leaving Kolkata, India" />
 </div>
 
 <hr opacity="0.2"/>
 
-<!-- 03 // TECH MATRIX -->
-<h3 align="left"><code>[03 // TECHNICAL MATRIX &amp; TOOLING]</code></h3>
+<!-- 04 // STACKS -->
+<h3 align="left">[04 // DESIGN STACK &amp; TECHNICAL STACK]</h3>
 
-> #### <code>[01] FRONTEND &amp; DESIGN SYSTEM</code>
+> #### [A] DESIGN STACK
+<p align="left">
+  <img src="https://img.shields.io/badge/Figma-0A0A0A?style=for-the-badge&logo=figma&logoColor=F24E1E" />
+  <img src="https://img.shields.io/badge/Figma_Dev_Mode-0A0A0A?style=for-the-badge&logo=figma&logoColor=0ACF83" />
+  <img src="https://img.shields.io/badge/Adobe_XD-0A0A0A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MS_Clarity-0A0A0A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude-0A0A0A?style=for-the-badge&logo=claude&logoColor=D97757" />
+</p>
+
+> #### [B] TECHNICAL STACK // FRONTEND
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-0A0A0A?style=for-the-badge&logo=html5&logoColor=E34F26" />
   <img src="https://img.shields.io/badge/CSS3-0A0A0A?style=for-the-badge&logo=css3&logoColor=1572B6" />
@@ -97,10 +144,9 @@
   <img src="https://img.shields.io/badge/React-0A0A0A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-0A0A0A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/TailwindCSS-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
-  <img src="https://img.shields.io/badge/Figma-0A0A0A?style=for-the-badge&logo=figma&logoColor=F24E1E" />
 </p>
 
-> #### <code>[02] BACKEND &amp; DATABASE ENGINE</code>
+> #### [B] TECHNICAL STACK // BACKEND &amp; DATABASE
 <p align="left">
   <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
   <img src="https://img.shields.io/badge/Express-0A0A0A?style=for-the-badge&logo=express&logoColor=FFFFFF" />
@@ -109,7 +155,7 @@
   <img src="https://img.shields.io/badge/PostgreSQL-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
 </p>
 
-> #### <code>[03] SYSTEM INFRASTRUCTURE &amp; DEVOPS</code>
+> #### [B] TECHNICAL STACK // TOOLS &amp; DEVOPS
 <p align="left">
   <img src="https://img.shields.io/badge/Git-0A0A0A?style=for-the-badge&logo=git&logoColor=F05032" />
   <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=FFFFFF" />
@@ -124,19 +170,19 @@
 
 <hr opacity="0.2"/>
 
-<!-- 04 // METRICS & ACTIVITY GRAPH -->
-<h3 align="left"><code>[04 // ACTIVITY &amp; REPOSITORY METRICS]</code></h3>
+<!-- 05 // METRICS & ACTIVITY GRAPH -->
+<h3 align="left">[05 // ACTIVITY &amp; REPOSITORY METRICS]</h3>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-activity-overview.svg?v=1" width="100%" alt="Activity Overview Radar Chart" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-activity-overview.svg?v=2" width="100%" alt="Activity Overview Radar Chart" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-languages.svg?v=1" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-languages.svg?v=2" width="48%" alt="Top Languages" />
   &nbsp;
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-productive-time.svg?v=1" width="48%" alt="Productive Hours" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-productive-time.svg?v=2" width="48%" alt="Productive Hours" />
 </div>
 
 <br/>
@@ -148,7 +194,7 @@
 <hr opacity="0.2"/>
 
 <!-- CONTRIBUTIONS & SPACE SHOOTER -->
-<h3 align="left"><code>[05 // CONTRIBUTION MATRIX]</code></h3>
+<h3 align="left">[06 // CONTRIBUTION MATRIX]</h3>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/game.gif" alt="Space Shooter Contribution Graph" width="100%" />
@@ -157,11 +203,11 @@
 <hr opacity="0.2"/>
 
 <!-- BATCAVE SOUND CONSOLE & DEV QUOTE -->
-<h3 align="left"><code>[06 // BATCAVE SOUND CONSOLE]</code></h3>
+<h3 align="left">[07 // BATCAVE SOUND CONSOLE]</h3>
 
 <div align="center">
   <a href="https://htmlpreview.github.io/?https://github.com/adm04/adm04/blob/main/arka-player-interactive.html" target="_blank" title="Click to open The Batman (2022) 29-Track Score Player">
-    <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-player.svg?v=2" width="340" alt="Animated Music Player Widget" />
+    <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/arka-player.svg?v=4" width="340" alt="Animated Music Player Widget" />
   </a>
   <br/><br/>
   <a href="https://htmlpreview.github.io/?https://github.com/adm04/adm04/blob/main/arka-player-interactive.html" target="_blank">
@@ -178,14 +224,14 @@
 <hr opacity="0.2"/>
 
 <!-- CONNECT WITH ME -->
-<h3 align="left"><code>[07 // CONNECT &amp; DISPATCH]</code></h3>
+<h3 align="left">[08 // CONNECT &amp; DISPATCH]</h3>
 
 <p align="center">
   <a href="https://github.com/adm04" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0A0A0A" alt="GitHub" />
   </a>
   &nbsp;
-  <a href="mailto:87759235+adm04@users.noreply.github.com">
+  <a href="mailto:arkadeb03@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=D71921&labelColor=0A0A0A" alt="Email" />
   </a>
   &nbsp;
@@ -197,6 +243,6 @@
 <br/>
 
 <div align="center">
-  <p><code>. . . . . . . . . [ ADM-OS // END OF READOUT ] . . . . . . . . .</code></p>
+  <p>. . . . . . . . . [ ADM-OS // END OF READOUT ] . . . . . . . . .</p>
 </div>
 
