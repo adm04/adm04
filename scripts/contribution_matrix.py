@@ -1,4 +1,5 @@
-"""Draws assets/contribution-matrix.svg: the last year of contributions with a shine sweeping across."""
+"""Draws assets/contribution-matrix.svg: the last year of contributions, popping in
+as a diagonal wave and then shining in the same wave every few seconds."""
 import json, os, pathlib, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -16,6 +17,14 @@ DIGITS = {
     "8": "01110 10001 10001 01110 10001 10001 01110", "9": "01110 10001 10001 01111 00001 00001 01110",
     ",": "00 00 00 00 00 00 01 10"}
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+STYLE = """
+@keyframes pop{0%{opacity:0;transform:scale(.3)}70%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:none}}
+@keyframes shine{0%,17%,100%{transform:none;fill:var(--f)}3%{transform:scale(.6);fill:var(--f)}8%{transform:scale(1.18);fill:#7dffa0}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.c{transform-box:fill-box;transform-origin:center;animation:pop .4s ease-out both,shine 5s ease-in-out infinite}
+.r{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.c,.r{animation:none}}
+"""
 CELL, STEP, LEFT, TOP, W, H = 14, 18, 26, 116, 1002, 286
 
 
@@ -32,13 +41,13 @@ def render(cal):
     labels = json.loads((ROOT / "scripts/labels.json").read_text())
     word = lambda k, x, y, fill: f'<path transform="translate({x} {y})" fill="{fill}" d="{labels[k]["d"]}"/>'
     weeks = cal["weeks"][-53:]
-    cells, clip, months, last = "", "", [], None
+    cells, months, last = "", [], None
     for i, week in enumerate(weeks):
         x = LEFT + i * STEP
         for day in week["contributionDays"]:
-            box = f'<rect x="{x}" y="{TOP + day["weekday"] * STEP}" width="{CELL}" height="{CELL}" rx="4.5"'
-            cells += f'{box} fill="{COLORS[day["contributionLevel"]]}"/>'
-            clip += box + "/>"
+            wave = 0.3 + i * 0.03 + day["weekday"] * 0.02  # left to right, top to bottom
+            cells += (f'<rect class="c" style="--f:{COLORS[day["contributionLevel"]]};animation-delay:{wave:.2f}s,{wave + 3.4:.2f}s" x="{x}" y="{TOP + day["weekday"] * STEP}" '
+                      f'width="{CELL}" height="{CELL}" rx="4.5" fill="{COLORS[day["contributionLevel"]]}"/>')
         month = int(week["contributionDays"][0]["date"][5:7])
         if month != last:
             if months and x - months[-1][0] < 40:
@@ -58,19 +67,11 @@ def render(cal):
     legend = word("Less", lx - labels["Less"]["w"] - 8, 262, "#8a8f8c") + word("More", lx + 5 * STEP + 4, 262, "#8a8f8c")
     legend += "".join(f'<rect x="{lx + i * STEP}" y="250" width="{CELL}" height="{CELL}" rx="4.5" fill="{c}"/>' for i, c in enumerate(COLORS.values()))
 
-    def sweep(width, grad):  # one pass in about 2s, then a pause, every 4s
-        return (f'<g transform="skewX(-20)"><rect x="0" y="-10" width="{width}" height="{H + 20}" fill="url(#{grad})">'
-                f'<animateTransform attributeName="transform" type="translate" values="{-width} 0;{W + 130} 0;{W + 130} 0" '
-                'keyTimes="0;0.55;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1" dur="4s" repeatCount="indefinite"/></rect></g>')
-
-    stops = lambda c, o: f'<stop offset="0" stop-color="{c}" stop-opacity="0"/><stop offset="0.5" stop-color="{c}" stop-opacity="{o}"/><stop offset="1" stop-color="{c}" stop-opacity="0"/>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
-<defs><clipPath id="cells">{clip}</clipPath><clipPath id="card"><rect width="{W}" height="{H}" rx="20"/></clipPath>
-<linearGradient id="shine">{stops("#6dff95", 0.95)}</linearGradient><linearGradient id="haze">{stops("#39d353", 0.2)}</linearGradient></defs>
-<g clip-path="url(#card)"><rect width="{W}" height="{H}" fill="#0a0a0a"/>
-<g fill="#fff">{number}</g>{word("caption", round(x + 8, 1), 64, "#b9c0bc")}{months}
-{cells}{legend}
-<g>{sweep(360, "haze")}</g><g clip-path="url(#cells)">{sweep(190, "shine")}</g></g>
+<style>{STYLE}</style><rect width="{W}" height="{H}" rx="20" fill="#0a0a0a"/>
+<g class="r"><g fill="#fff">{number}</g>{word("caption", round(x + 8, 1), 64, "#b9c0bc")}</g>{months}
+{cells}
+{legend}
 <rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="19.5" fill="none" stroke="#222" stroke-width="1.5"/></svg>
 '''
 

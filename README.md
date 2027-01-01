@@ -78,7 +78,7 @@
 <h3 align="left">[02 // CONTRIBUTION MATRIX]</h3>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/contribution-matrix.svg?v=1" width="100%" alt="Contributions in the last year, refreshed daily" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/contribution-matrix.svg?v=2" width="100%" alt="Contributions in the last year, refreshed daily" />
 </div>
 
 <hr opacity="0.2"/>
@@ -125,7 +125,7 @@
 <h3 align="left">[04 // GLOBAL MATRIX &amp; PRESENCE]</h3>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/globe.webp?v=2" width="100%" alt="Rotating 3D globe with arcs leaving Kolkata, India" />
+  <img src="https://raw.githubusercontent.com/adm04/adm04/main/assets/globe.webp?v=3" width="100%" alt="Rotating 3D globe with arcs leaving Kolkata, India" />
 </div>
 
 <hr opacity="0.2"/>
